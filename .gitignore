@@ -1,0 +1,35 @@
+# Arquivos compilados Java
+*.class
+
+# Arquivos de teste temporários
+test_input.txt
+
+# Pacotes JAR
+*.jar
+*.war
+*.ear
+
+# Diretórios de IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# NetBeans
+nbproject/
+build/
+dist/
+
+# Maven / Gradle
+target/
+.gradle/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
